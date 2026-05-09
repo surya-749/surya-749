@@ -1,5 +1,5 @@
 # 💫 About Me:
-## Hi there, I'm Surya 👋<br><br>🎓 Student passionate about technology, problem solving, and building impactful projects.<br><br>🚀 Currently exploring:<br>- AI & Machine Learning<br>- Cloud Computing<br>- Open Source<br>- Full Stack Development<br><br>💡 I enjoy connecting concepts across different domains and turning ideas into practical projects.<br><br>🛠️ Tech Stack:<br>- C++<br>- Python<br>- JavaScript<br>- React<br>- Git & GitHub<br>-Next.js<br>-HTML&CSS<br><br>🌱 Currently learning:<br>- AI/ML Development<br>- APIs & Backend Systems<br>- Cloud & Deployment<br>- Open Source Collaboration<br><br>🏆 Open Source:<br>Contributor at GSSoC 2026 in:<br>- Open Source Track<br>- AI/Agents Track<br><br>
+## Hi there, I'm Surya 👋<br><br>🎓 Student passionate about technology, problem solving, and building impactful projects.<br><br>🚀 Currently exploring:<br>- AI & Machine Learning<br>- Cloud Computing<br>- Open Source<br>- Full Stack Development<br><br>💡 I enjoy connecting concepts across different domains and turning ideas into practical projects.<br><br>🏆 Open Source:<br>Contributor at GSSoC 2026 in:<br>- Open Source Track<br>- AI/Agents Track<br><br>
 
 
 ## 🌐 Socials:
